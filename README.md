@@ -14,6 +14,20 @@ This repository supplements the thesis *Design and Implementation of a Multimoda
 | [S4 · 系统 / System](docs/S4_Ch5_System_Code_and_Benchmarks.md) | 核心代码、接口契约、18 项非功能需求、千人压测 / Core code, contracts, 18 nonfunctional requirements and cross-host load tests |
 | [S5 · 复现与局限 / Reproducibility & limitations](docs/S5_Extended_Limitations_and_Reproducibility.md) | 时间切分、冻结与预处理、证据适用范围 / Chronological splits, freeze protocol, preprocessing and threats to validity |
 
+## v1.0 扩展图表与数据总览 / v1.0 Extended Inventory
+
+以下沿用迁移前的论文编号。S2–S4 各自的首表提供逐项索引。
+
+| 文档 | 收录条目 / Included items |
+| --- | --- |
+| [S1](docs/S1_Appendix_Grid_Security_and_CloudNative.md) | 物理与云原生扩展校核、墙钟与吞吐测量；两幅灰度矢量图及预览。 |
+| [S2](docs/S2_Ch3_Multimodal_Extended.md) | 表 3-2、3-7（7 行）、3-9；图 3-5（含六项数值）、3-8；原生异常与中文迁移统计、验证损失筛选与视觉容错迭代。 |
+| [S3](docs/S3_Ch4_Forecast_Extended.md) | 表 4-4（含缺失压力）、4-6（26 行）、4-7（20 行）；图 4-5、4-6、4-9；去重、跨种子路由、专家规模、六种层级调和对照。 |
+| [S4](docs/S4_Ch5_System_Code_and_Benchmarks.md) | 表 5-2、5-3、5-4、5-9、5-10、5-15；图 5-7 的 Mermaid 状态图及八条转换；两段 Java 清单及覆盖五个专题的三张原尺寸截图。 |
+| [S5](docs/S5_Extended_Limitations_and_Reproducibility.md) | 冻结与数据重建步骤、原第 3–6 章扩展适用边界及待验收条件。 |
+
+图件共 7 幅矢量 PDF、7 张对应的 150 dpi PNG 预览和 3 张原尺寸 UI 截图。除 S1 的两幅历史图从当前论文源图转换为灰度外，其余矢量图直接复制。原编号仅用于核对迁移前的图表。
+
 ## 公开数据来源 / Public data access and terms
 
 | 来源 / Source | 访问 / Access | 许可或条款 / License or terms |
@@ -30,6 +44,6 @@ This repository supplements the thesis *Design and Implementation of a Multimoda
 
 ## 复现声明 / Reproducibility statement
 
-本补充材料支持核对汇总结果、重建已公开的评测协议和比较口径。它包含配置、代码片段、测量表及三张矢量图和预览，不分发原始数据、冻结权重、逐条标注、运行产物或完整部署包。严格复算已有轨迹需要原始冻结配置和运行环境。获取数据、处理时钟和冻结评测的步骤见 [S5](docs/S5_Extended_Limitations_and_Reproducibility.md)。上游许可证仅适用于各自的上游工件。
+本补充材料支持核对汇总结果、重建已公开的评测协议和比较口径。它包含配置、代码片段、测量表及七幅矢量图及其预览、三张原尺寸界面截图，不分发原始数据、冻结权重、逐条标注、运行产物或完整部署包。严格复算已有轨迹需要原始冻结配置和运行环境。获取数据、处理时钟和冻结评测的步骤见 [S5](docs/S5_Extended_Limitations_and_Reproducibility.md)。上游许可证仅适用于各自的上游工件。
 
 The supplement supports audit of aggregate results and reconstruction of the documented protocols. It contains configurations, code excerpts, tables and vector figures with previews. Raw datasets, frozen weights, record-level annotations, run artifacts and a runnable deployment are not bundled. Exact numerical replay requires the original frozen setup. See [S5](docs/S5_Extended_Limitations_and_Reproducibility.md) for the acquisition, alignment and evaluation procedure. Upstream licenses govern their respective artifacts.
