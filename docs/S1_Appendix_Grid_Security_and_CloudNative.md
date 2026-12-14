@@ -51,6 +51,6 @@
 
 **图 2 · 弹性扩容、随机数据库承压与批处理吞吐**
 
-![弹性扩容、随机库承压与批处理吞吐](../figures/fig_ch5_stageb_cloudnative_scaling.png)
+![弹性扩容、随机库承压与批处理吞吐](../figures/fig_ch5_cloudnative_scaling.png)
 
-[查看矢量 PDF](../figures/fig_ch5_stageb_cloudnative_scaling.pdf)
+[查看矢量 PDF](../figures/fig_ch5_cloudnative_scaling.pdf)
